@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML 坦克大战</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <h1>🎮 坦克大战</h1>
+        <div class="hud">
+            <div class="stat">得分: <span id="score">0</span></div>
+            <div class="stat">生命: <span id="lives">3</span></div>
+            <div class="stat">关卡: <span id="level">1</span></div>
+        </div>
+        <canvas id="gameCanvas" width="624" height="624"></canvas>
+        <div class="controls">
+            <p><strong>操作说明：</strong>WASD / 方向键移动，空格 / J 射击，P 暂停，R 重新开始</p>
+        </div>
+        <div id="message" class="message hidden"></div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
